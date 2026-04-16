@@ -1,0 +1,6 @@
+@NorthwindWebApi_HostAddress = http://localhost:5018
+
+GET {{NorthwindWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
